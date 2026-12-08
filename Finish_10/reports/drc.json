@@ -1,0 +1,1724 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-25T02:08:35",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "Virgo-Pilot.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封裝 Q1",
+                    "pos": {
+                        "x": 19.410768,
+                        "y": 62.291331
+                    },
+                    "uuid": "0a445ed5-a4e2-42bf-9b9c-65cd5840dbf6"
+                },
+                {
+                    "description": "封裝 J1",
+                    "pos": {
+                        "x": 17.0,
+                        "y": 74.0
+                    },
+                    "uuid": "e50a2c57-b78b-4336-9e6b-07744cb94d67"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封裝 D20",
+                    "pos": {
+                        "x": 12.833253,
+                        "y": 65.541331
+                    },
+                    "uuid": "ab1fee73-a7d1-418c-95c2-fbc697be2544"
+                },
+                {
+                    "description": "封裝 J1",
+                    "pos": {
+                        "x": 17.0,
+                        "y": 74.0
+                    },
+                    "uuid": "e50a2c57-b78b-4336-9e6b-07744cb94d67"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C4 的參考欄位",
+                    "pos": {
+                        "x": 20.656173,
+                        "y": 100.175863
+                    },
+                    "uuid": "1f0b6490-b3a8-476e-a9f3-17bde5ea92a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "L1 的參考欄位",
+                    "pos": {
+                        "x": 22.226173,
+                        "y": 93.518839
+                    },
+                    "uuid": "a4abde38-6701-4357-87ad-c76851dd1ae7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C5 的參考欄位",
+                    "pos": {
+                        "x": 16.124822,
+                        "y": 95.223363
+                    },
+                    "uuid": "b7869079-a31b-412a-ab64-d5878decbae7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "U21 的參考欄位",
+                    "pos": {
+                        "x": 15.378875,
+                        "y": 90.273675
+                    },
+                    "uuid": "bf7b68ec-209d-4338-8c94-08461a271392"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C21 的參考欄位",
+                    "pos": {
+                        "x": 33.011849,
+                        "y": 101.832425
+                    },
+                    "uuid": "f572895f-2fbc-433d-b2c7-214a597153a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C35 的參考欄位",
+                    "pos": {
+                        "x": 23.795092,
+                        "y": 94.2468
+                    },
+                    "uuid": "be32e371-32d3-4a84-80c5-98b4606c634d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C44 的參考欄位",
+                    "pos": {
+                        "x": 48.579416,
+                        "y": 101.832425
+                    },
+                    "uuid": "7d34a99d-bc68-47e6-bfb7-974613e35d07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "U10 的參考欄位",
+                    "pos": {
+                        "x": 51.274822,
+                        "y": 90.089154
+                    },
+                    "uuid": "1e951da4-c6c1-4e10-ae1e-da30a6fd86ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C57 的參考欄位",
+                    "pos": {
+                        "x": 51.304822,
+                        "y": 92.851644
+                    },
+                    "uuid": "7471280a-7688-4fff-9d23-a9081d9ce60a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "R54 的參考欄位",
+                    "pos": {
+                        "x": 32.097795,
+                        "y": 101.832425
+                    },
+                    "uuid": "6e2ab8e8-273a-464e-a3e6-b3fc88944568"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "R60 的參考欄位",
+                    "pos": {
+                        "x": 51.304822,
+                        "y": 83.992894
+                    },
+                    "uuid": "d468e3d4-818f-482f-8cfe-190b4ea9a556"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C65 的參考欄位",
+                    "pos": {
+                        "x": 42.741578,
+                        "y": 101.832425
+                    },
+                    "uuid": "03027a6a-f47e-480f-9f90-bd196b991a89"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C66 的參考欄位",
+                    "pos": {
+                        "x": 44.687524,
+                        "y": 101.832425
+                    },
+                    "uuid": "042d2f75-f27b-46df-a23c-25be9c1b4412"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "R93 的參考欄位",
+                    "pos": {
+                        "x": 69.304822,
+                        "y": 85.946019
+                    },
+                    "uuid": "491d394f-76a1-41c8-8584-1e0079225168"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C67 的參考欄位",
+                    "pos": {
+                        "x": 46.63347,
+                        "y": 101.832425
+                    },
+                    "uuid": "eff6c5a9-1e94-4323-8ba6-cb4c581fdf62"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C68 的參考欄位",
+                    "pos": {
+                        "x": 40.795632,
+                        "y": 101.832425
+                    },
+                    "uuid": "82342d45-4c96-43d2-8c5b-5a7a7619c772"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D102 的參考欄位",
+                    "pos": {
+                        "x": 8.266751,
+                        "y": 49.721257
+                    },
+                    "uuid": "c3cfdf30-6355-45a1-a51c-65a8e99cde3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D111 的參考欄位",
+                    "pos": {
+                        "x": 68.681614,
+                        "y": 85.179317
+                    },
+                    "uuid": "574de9a1-1153-4f2d-ab26-bba81dfac702"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D125 的參考欄位",
+                    "pos": {
+                        "x": 15.654587,
+                        "y": 120.823848
+                    },
+                    "uuid": "40ea659b-2d10-42b0-8cb8-5ad151e25dfd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D130 的參考欄位",
+                    "pos": {
+                        "x": 35.600533,
+                        "y": 114.964473
+                    },
+                    "uuid": "8ef30718-b68e-4350-ad74-fb5b6498a91d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "TP1 的參考欄位",
+                    "pos": {
+                        "x": 9.15,
+                        "y": 50.5
+                    },
+                    "uuid": "f2e4b38b-00d1-46f0-9245-d933935a500b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C70 的參考欄位",
+                    "pos": {
+                        "x": 5.305,
+                        "y": 39.25
+                    },
+                    "uuid": "6a1b7c6b-a64e-420e-b2f3-26d2608c1e25"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C69 的參考欄位",
+                    "pos": {
+                        "x": 5.895,
+                        "y": 32.0
+                    },
+                    "uuid": "f1de5d3a-017d-4f48-95c4-95eb764b7018"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "R97 的參考欄位",
+                    "pos": {
+                        "x": 36.25,
+                        "y": 114.18
+                    },
+                    "uuid": "045722a6-2fe1-4048-a9c2-45cd8518a331"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "D2 的參考欄位",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 112.82
+                    },
+                    "uuid": "01d23344-f32c-44d9-8d91-dc05f135ce7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 R14",
+                    "pos": {
+                        "x": 5.325863,
+                        "y": 30.8393
+                    },
+                    "uuid": "a09a930e-b01c-43c8-bcdf-1260b3c4d60e"
+                },
+                {
+                    "description": "C69 的參考欄位",
+                    "pos": {
+                        "x": 5.895,
+                        "y": 32.0
+                    },
+                    "uuid": "f1de5d3a-017d-4f48-95c4-95eb764b7018"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "C69 的參考欄位",
+                    "pos": {
+                        "x": 5.895,
+                        "y": 32.0
+                    },
+                    "uuid": "f1de5d3a-017d-4f48-95c4-95eb764b7018"
+                },
+                {
+                    "description": "R14 的參考欄位",
+                    "pos": {
+                        "x": 5.088605,
+                        "y": 31.7468
+                    },
+                    "uuid": "fe6debbf-ef67-43e4-8de6-1c47fbde556f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0770 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 JP5",
+                    "pos": {
+                        "x": 23.38,
+                        "y": 19.27
+                    },
+                    "uuid": "669c4b56-511b-4fef-a304-5d1120c22da2"
+                },
+                {
+                    "description": "R28 的參考欄位",
+                    "pos": {
+                        "x": 24.061578,
+                        "y": 22.569144
+                    },
+                    "uuid": "8024cb80-a8a5-4647-ae5e-826ec74c1eb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0770 mm)",
+            "items": [
+                {
+                    "description": "R28 的參考欄位",
+                    "pos": {
+                        "x": 24.061578,
+                        "y": 22.569144
+                    },
+                    "uuid": "8024cb80-a8a5-4647-ae5e-826ec74c1eb8"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 JP5",
+                    "pos": {
+                        "x": 20.62,
+                        "y": 21.92
+                    },
+                    "uuid": "b9138e9c-64ea-499e-908b-e45903e5f3a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0696 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D102",
+                    "pos": {
+                        "x": 9.006751,
+                        "y": 50.531257
+                    },
+                    "uuid": "4228b199-e130-411c-be94-b1e9ea20e973"
+                },
+                {
+                    "description": "TP1 的參考欄位",
+                    "pos": {
+                        "x": 9.15,
+                        "y": 50.5
+                    },
+                    "uuid": "f2e4b38b-00d1-46f0-9245-d933935a500b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0956 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 U25",
+                    "pos": {
+                        "x": 5.66,
+                        "y": 33.47
+                    },
+                    "uuid": "8f4b7ecb-dcfd-4a2e-b183-6ea82675affa"
+                },
+                {
+                    "description": "C69 的參考欄位",
+                    "pos": {
+                        "x": 5.895,
+                        "y": 32.0
+                    },
+                    "uuid": "f1de5d3a-017d-4f48-95c4-95eb764b7018"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0956 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 U25",
+                    "pos": {
+                        "x": 4.19,
+                        "y": 33.47
+                    },
+                    "uuid": "b7dabcd8-1e99-4ce4-88af-29bb93f7d212"
+                },
+                {
+                    "description": "C69 的參考欄位",
+                    "pos": {
+                        "x": 5.895,
+                        "y": 32.0
+                    },
+                    "uuid": "f1de5d3a-017d-4f48-95c4-95eb764b7018"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0574 mm)",
+            "items": [
+                {
+                    "description": "U25 的參考欄位",
+                    "pos": {
+                        "x": 4.925,
+                        "y": 36.38
+                    },
+                    "uuid": "0d89b215-0720-49c7-8db7-1bb0cefdd872"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 U25",
+                    "pos": {
+                        "x": 5.66,
+                        "y": 35.69
+                    },
+                    "uuid": "b30b815b-6699-4ada-9aa4-064b4048fcfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "U25 的參考欄位",
+                    "pos": {
+                        "x": 4.925,
+                        "y": 36.38
+                    },
+                    "uuid": "0d89b215-0720-49c7-8db7-1bb0cefdd872"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 J13",
+                    "pos": {
+                        "x": 6.14,
+                        "y": 36.515
+                    },
+                    "uuid": "e8bc62ba-d5f7-48bc-9945-bd19091e0ee6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0896 mm)",
+            "items": [
+                {
+                    "description": "U25 的參考欄位",
+                    "pos": {
+                        "x": 4.925,
+                        "y": 36.38
+                    },
+                    "uuid": "0d89b215-0720-49c7-8db7-1bb0cefdd872"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 J13",
+                    "pos": {
+                        "x": 7.74,
+                        "y": 36.515
+                    },
+                    "uuid": "fdba0a72-6e9e-4170-9327-96c795faa993"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "U25 的參考欄位",
+                    "pos": {
+                        "x": 4.925,
+                        "y": 36.38
+                    },
+                    "uuid": "0d89b215-0720-49c7-8db7-1bb0cefdd872"
+                },
+                {
+                    "description": "F.Silkscreen 上的 多邊形 U25",
+                    "pos": {
+                        "x": 6.105,
+                        "y": 35.67
+                    },
+                    "uuid": "b799e7c1-f459-45e2-bfcb-086037712b2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0123 mm)",
+            "items": [
+                {
+                    "description": "U25 的參考欄位",
+                    "pos": {
+                        "x": 4.925,
+                        "y": 36.38
+                    },
+                    "uuid": "0d89b215-0720-49c7-8db7-1bb0cefdd872"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 U25",
+                    "pos": {
+                        "x": 5.66,
+                        "y": 35.665
+                    },
+                    "uuid": "93bff2be-dcc1-481b-a5be-4b92dd7ff8ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0143 mm)",
+            "items": [
+                {
+                    "description": "C70 的參考欄位",
+                    "pos": {
+                        "x": 5.305,
+                        "y": 39.25
+                    },
+                    "uuid": "6a1b7c6b-a64e-420e-b2f3-26d2608c1e25"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 J13",
+                    "pos": {
+                        "x": 6.14,
+                        "y": 38.315
+                    },
+                    "uuid": "9440d92d-f8c4-4474-99bc-eaab7ef977ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "U25 的參考欄位",
+                    "pos": {
+                        "x": 4.925,
+                        "y": 36.38
+                    },
+                    "uuid": "0d89b215-0720-49c7-8db7-1bb0cefdd872"
+                },
+                {
+                    "description": "D106 的參考欄位",
+                    "pos": {
+                        "x": 2.462658,
+                        "y": 36.622818
+                    },
+                    "uuid": "d1e1541d-b52f-49e2-9608-963394dd48c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0251 mm)",
+            "items": [
+                {
+                    "description": "U25 的參考欄位",
+                    "pos": {
+                        "x": 4.925,
+                        "y": 36.38
+                    },
+                    "uuid": "0d89b215-0720-49c7-8db7-1bb0cefdd872"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 U25",
+                    "pos": {
+                        "x": 4.19,
+                        "y": 35.69
+                    },
+                    "uuid": "dad7a978-bab1-491e-a822-f1c43c189f12"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "D102 的參考欄位",
+                    "pos": {
+                        "x": 8.266751,
+                        "y": 49.721257
+                    },
+                    "uuid": "c3cfdf30-6355-45a1-a51c-65a8e99cde3f"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 TP1",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 48.35
+                    },
+                    "uuid": "ca2a259c-0960-4896-a97a-10fa93264b0a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0452 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D102",
+                    "pos": {
+                        "x": 9.006751,
+                        "y": 50.531257
+                    },
+                    "uuid": "74e7a18b-4c6e-4f32-acad-deb52735ffc4"
+                },
+                {
+                    "description": "TP1 的參考欄位",
+                    "pos": {
+                        "x": 9.15,
+                        "y": 50.5
+                    },
+                    "uuid": "f2e4b38b-00d1-46f0-9245-d933935a500b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "D102 的參考欄位",
+                    "pos": {
+                        "x": 8.266751,
+                        "y": 49.721257
+                    },
+                    "uuid": "c3cfdf30-6355-45a1-a51c-65a8e99cde3f"
+                },
+                {
+                    "description": "TP1 的參考欄位",
+                    "pos": {
+                        "x": 9.15,
+                        "y": 50.5
+                    },
+                    "uuid": "f2e4b38b-00d1-46f0-9245-d933935a500b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0773 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 TP1",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 48.35
+                    },
+                    "uuid": "ca2a259c-0960-4896-a97a-10fa93264b0a"
+                },
+                {
+                    "description": "TP1 的參考欄位",
+                    "pos": {
+                        "x": 9.15,
+                        "y": 50.5
+                    },
+                    "uuid": "f2e4b38b-00d1-46f0-9245-d933935a500b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0780 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 J18",
+                    "pos": {
+                        "x": 10.61,
+                        "y": 85.785
+                    },
+                    "uuid": "7fe4e8ca-cada-468e-8e44-4be7515cf237"
+                },
+                {
+                    "description": "D117 的參考欄位",
+                    "pos": {
+                        "x": 11.26067,
+                        "y": 91.23157
+                    },
+                    "uuid": "c4d0d97d-6117-49e0-9f09-49e80347f9fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0919 mm)",
+            "items": [
+                {
+                    "description": "J18 的參考欄位",
+                    "pos": {
+                        "x": 8.0,
+                        "y": 83.75
+                    },
+                    "uuid": "4f978ca8-6879-499f-9020-717bd18553a3"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 R7",
+                    "pos": {
+                        "x": 7.28378,
+                        "y": 83.085394
+                    },
+                    "uuid": "7c7d5a11-7cfd-40b0-92a3-5bba1e202925"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0507 mm)",
+            "items": [
+                {
+                    "description": "D125 的參考欄位",
+                    "pos": {
+                        "x": 15.654587,
+                        "y": 120.823848
+                    },
+                    "uuid": "40ea659b-2d10-42b0-8cb8-5ad151e25dfd"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 R65",
+                    "pos": {
+                        "x": 14.094591,
+                        "y": 120.68305
+                    },
+                    "uuid": "48f1129b-d1c7-40ea-bcc0-5c6b56369183"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "C4 的參考欄位",
+                    "pos": {
+                        "x": 20.656173,
+                        "y": 100.175863
+                    },
+                    "uuid": "1f0b6490-b3a8-476e-a9f3-17bde5ea92a6"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 L1",
+                    "pos": {
+                        "x": 25.036173,
+                        "y": 100.328839
+                    },
+                    "uuid": "64637cfc-566d-439f-9e33-f442e7a43e91"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0743 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 L1",
+                    "pos": {
+                        "x": 19.416173,
+                        "y": 94.208839
+                    },
+                    "uuid": "52ae1da8-ad08-4b56-a5fc-05f9702c8f13"
+                },
+                {
+                    "description": "C35 的參考欄位",
+                    "pos": {
+                        "x": 23.795092,
+                        "y": 94.2468
+                    },
+                    "uuid": "be32e371-32d3-4a84-80c5-98b4606c634d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "L1 的參考欄位",
+                    "pos": {
+                        "x": 22.226173,
+                        "y": 93.518839
+                    },
+                    "uuid": "a4abde38-6701-4357-87ad-c76851dd1ae7"
+                },
+                {
+                    "description": "C35 的參考欄位",
+                    "pos": {
+                        "x": 23.795092,
+                        "y": 94.2468
+                    },
+                    "uuid": "be32e371-32d3-4a84-80c5-98b4606c634d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0923 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D127",
+                    "pos": {
+                        "x": 27.493236,
+                        "y": 122.783848
+                    },
+                    "uuid": "06a146c6-0229-4871-a541-d20b5e4c09cb"
+                },
+                {
+                    "description": "D127 的參考欄位",
+                    "pos": {
+                        "x": 28.303236,
+                        "y": 123.448848
+                    },
+                    "uuid": "e32c03df-0ceb-4d31-9625-3c6c5953d874"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D2",
+                    "pos": {
+                        "x": 34.015,
+                        "y": 114.985
+                    },
+                    "uuid": "5870b41a-70fc-47c3-81c6-ce396d133be9"
+                },
+                {
+                    "description": "D130 的參考欄位",
+                    "pos": {
+                        "x": 35.600533,
+                        "y": 114.964473
+                    },
+                    "uuid": "8ef30718-b68e-4350-ad74-fb5b6498a91d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0899 mm)",
+            "items": [
+                {
+                    "description": "R97 的參考欄位",
+                    "pos": {
+                        "x": 36.25,
+                        "y": 114.18
+                    },
+                    "uuid": "045722a6-2fe1-4048-a9c2-45cd8518a331"
+                },
+                {
+                    "description": "D130 的參考欄位",
+                    "pos": {
+                        "x": 35.600533,
+                        "y": 114.964473
+                    },
+                    "uuid": "8ef30718-b68e-4350-ad74-fb5b6498a91d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0324 mm)",
+            "items": [
+                {
+                    "description": "R97 的參考欄位",
+                    "pos": {
+                        "x": 36.25,
+                        "y": 114.18
+                    },
+                    "uuid": "045722a6-2fe1-4048-a9c2-45cd8518a331"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D2",
+                    "pos": {
+                        "x": 36.3,
+                        "y": 113.515
+                    },
+                    "uuid": "a059d372-8edf-41bb-bafc-ea9a357ca40b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0982 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D2",
+                    "pos": {
+                        "x": 34.015,
+                        "y": 113.515
+                    },
+                    "uuid": "1c1b3148-720e-446f-8a10-822cb7042468"
+                },
+                {
+                    "description": "D130 的參考欄位",
+                    "pos": {
+                        "x": 35.600533,
+                        "y": 114.964473
+                    },
+                    "uuid": "8ef30718-b68e-4350-ad74-fb5b6498a91d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0276 mm)",
+            "items": [
+                {
+                    "description": "D2 的參考欄位",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 112.82
+                    },
+                    "uuid": "01d23344-f32c-44d9-8d91-dc05f135ce7d"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 R97",
+                    "pos": {
+                        "x": 36.487258,
+                        "y": 112.2275
+                    },
+                    "uuid": "204b75d4-1005-417c-8828-7fcb0ca71bac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 R54",
+                    "pos": {
+                        "x": 33.005295,
+                        "y": 102.069683
+                    },
+                    "uuid": "6ac565aa-bb18-4a65-9dc6-6cdb8cbd7cde"
+                },
+                {
+                    "description": "C21 的參考欄位",
+                    "pos": {
+                        "x": 33.011849,
+                        "y": 101.832425
+                    },
+                    "uuid": "f572895f-2fbc-433d-b2c7-214a597153a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0719 mm)",
+            "items": [
+                {
+                    "description": "R54 的參考欄位",
+                    "pos": {
+                        "x": 32.097795,
+                        "y": 101.832425
+                    },
+                    "uuid": "6e2ab8e8-273a-464e-a3e6-b3fc88944568"
+                },
+                {
+                    "description": "C21 的參考欄位",
+                    "pos": {
+                        "x": 33.011849,
+                        "y": 101.832425
+                    },
+                    "uuid": "f572895f-2fbc-433d-b2c7-214a597153a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "R54 的參考欄位",
+                    "pos": {
+                        "x": 32.097795,
+                        "y": 101.832425
+                    },
+                    "uuid": "6e2ab8e8-273a-464e-a3e6-b3fc88944568"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C21",
+                    "pos": {
+                        "x": 32.091849,
+                        "y": 101.691845
+                    },
+                    "uuid": "97db0941-53f4-4653-b86e-9bd94d2fe7a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "R22 的參考欄位",
+                    "pos": {
+                        "x": 37.449146,
+                        "y": 74.488675
+                    },
+                    "uuid": "40325c4b-187d-45d1-ab78-b63a253cce86"
+                },
+                {
+                    "description": "C30 的參考欄位",
+                    "pos": {
+                        "x": 37.696714,
+                        "y": 74.488675
+                    },
+                    "uuid": "73f7bc9c-d2d1-42d0-bdc9-3c6f7ccf8f2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "R22 的參考欄位",
+                    "pos": {
+                        "x": 37.449146,
+                        "y": 74.488675
+                    },
+                    "uuid": "40325c4b-187d-45d1-ab78-b63a253cce86"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C30",
+                    "pos": {
+                        "x": 36.956714,
+                        "y": 74.629255
+                    },
+                    "uuid": "8c6df5fa-203c-4acf-a5aa-80b998ac3976"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0890 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C26",
+                    "pos": {
+                        "x": 51.164242,
+                        "y": 84.006019
+                    },
+                    "uuid": "502e11ee-7788-4682-b5c6-f27b170bb28d"
+                },
+                {
+                    "description": "R60 的參考欄位",
+                    "pos": {
+                        "x": 51.304822,
+                        "y": 83.992894
+                    },
+                    "uuid": "d468e3d4-818f-482f-8cfe-190b4ea9a556"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 U10",
+                    "pos": {
+                        "x": 52.009822,
+                        "y": 92.974154
+                    },
+                    "uuid": "46092ee4-07de-4490-bcfe-bb5feb34a69e"
+                },
+                {
+                    "description": "C57 的參考欄位",
+                    "pos": {
+                        "x": 51.304822,
+                        "y": 92.851644
+                    },
+                    "uuid": "7471280a-7688-4fff-9d23-a9081d9ce60a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 U10",
+                    "pos": {
+                        "x": 52.009822,
+                        "y": 92.999154
+                    },
+                    "uuid": "5b49aeee-aeba-4db8-a0f8-b84a688c6438"
+                },
+                {
+                    "description": "C57 的參考欄位",
+                    "pos": {
+                        "x": 51.304822,
+                        "y": 92.851644
+                    },
+                    "uuid": "7471280a-7688-4fff-9d23-a9081d9ce60a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0809 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 U10",
+                    "pos": {
+                        "x": 50.539822,
+                        "y": 92.999154
+                    },
+                    "uuid": "3da7af75-3f74-443c-b324-4db1675ee1ab"
+                },
+                {
+                    "description": "C57 的參考欄位",
+                    "pos": {
+                        "x": 51.304822,
+                        "y": 92.851644
+                    },
+                    "uuid": "7471280a-7688-4fff-9d23-a9081d9ce60a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "U10 的參考欄位",
+                    "pos": {
+                        "x": 51.274822,
+                        "y": 90.089154
+                    },
+                    "uuid": "1e951da4-c6c1-4e10-ae1e-da30a6fd86ba"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C25",
+                    "pos": {
+                        "x": 51.164242,
+                        "y": 89.908831
+                    },
+                    "uuid": "54afda01-7852-43aa-b0a4-f719d3d4926f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0977 mm)",
+            "items": [
+                {
+                    "description": "U10 的參考欄位",
+                    "pos": {
+                        "x": 51.274822,
+                        "y": 90.089154
+                    },
+                    "uuid": "1e951da4-c6c1-4e10-ae1e-da30a6fd86ba"
+                },
+                {
+                    "description": "F.Silkscreen 上的 多邊形 U10",
+                    "pos": {
+                        "x": 50.094822,
+                        "y": 90.799154
+                    },
+                    "uuid": "7a5e7153-cf5e-44ef-be3a-cf605b9c4b32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C65",
+                    "pos": {
+                        "x": 40.801578,
+                        "y": 101.691845
+                    },
+                    "uuid": "3d0e3e7f-ba19-48a8-b04e-b5f9d5539935"
+                },
+                {
+                    "description": "C68 的參考欄位",
+                    "pos": {
+                        "x": 40.795632,
+                        "y": 101.832425
+                    },
+                    "uuid": "82342d45-4c96-43d2-8c5b-5a7a7619c772"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "C65 的參考欄位",
+                    "pos": {
+                        "x": 42.741578,
+                        "y": 101.832425
+                    },
+                    "uuid": "03027a6a-f47e-480f-9f90-bd196b991a89"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C66",
+                    "pos": {
+                        "x": 42.747524,
+                        "y": 101.691845
+                    },
+                    "uuid": "81dd0f1d-2c35-4e3c-9677-019483ce3644"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "C66 的參考欄位",
+                    "pos": {
+                        "x": 44.687524,
+                        "y": 101.832425
+                    },
+                    "uuid": "042d2f75-f27b-46df-a23c-25be9c1b4412"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C67",
+                    "pos": {
+                        "x": 44.69347,
+                        "y": 101.691845
+                    },
+                    "uuid": "234dcb1d-de0c-4124-998d-72c79f61899d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0818 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 R94",
+                    "pos": {
+                        "x": 38.915159,
+                        "y": 106.464214
+                    },
+                    "uuid": "0df02061-2be4-466c-8d7c-03eccca47927"
+                },
+                {
+                    "description": "C42 的參考欄位",
+                    "pos": {
+                        "x": 39.569686,
+                        "y": 105.352425
+                    },
+                    "uuid": "e3840712-bdf0-442c-95dc-83673b4a3909"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "D2 的參考欄位",
+                    "pos": {
+                        "x": 35.5,
+                        "y": 112.82
+                    },
+                    "uuid": "01d23344-f32c-44d9-8d91-dc05f135ce7d"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 R97",
+                    "pos": {
+                        "x": 36.487258,
+                        "y": 113.2725
+                    },
+                    "uuid": "200c1bdf-1010-45bb-b5a3-239004450c13"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0970 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D120",
+                    "pos": {
+                        "x": 47.439184,
+                        "y": 121.82032
+                    },
+                    "uuid": "0de6682a-bc0a-4327-80c7-1224e1657c2f"
+                },
+                {
+                    "description": "D119 的參考欄位",
+                    "pos": {
+                        "x": 45.816749,
+                        "y": 121.875411
+                    },
+                    "uuid": "d0ca0a43-afe2-4b3a-a19e-cee646de48f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0970 mm)",
+            "items": [
+                {
+                    "description": "D119 的參考欄位",
+                    "pos": {
+                        "x": 45.816749,
+                        "y": 121.875411
+                    },
+                    "uuid": "d0ca0a43-afe2-4b3a-a19e-cee646de48f7"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D120",
+                    "pos": {
+                        "x": 47.439184,
+                        "y": 121.82032
+                    },
+                    "uuid": "fff6cc8e-1b67-488b-aafa-9ad26ce1a1e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0803 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 C44",
+                    "pos": {
+                        "x": 46.639416,
+                        "y": 101.691845
+                    },
+                    "uuid": "7cc02894-61c3-4b30-9870-dd5d05962929"
+                },
+                {
+                    "description": "C67 的參考欄位",
+                    "pos": {
+                        "x": 46.63347,
+                        "y": 101.832425
+                    },
+                    "uuid": "eff6c5a9-1e94-4323-8ba6-cb4c581fdf62"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "C44 的參考欄位",
+                    "pos": {
+                        "x": 48.579416,
+                        "y": 101.832425
+                    },
+                    "uuid": "7d34a99d-bc68-47e6-bfb7-974613e35d07"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 C38",
+                    "pos": {
+                        "x": 48.585362,
+                        "y": 101.691845
+                    },
+                    "uuid": "d92bba52-26ae-45d2-a588-81640a4abfdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "R93 的參考欄位",
+                    "pos": {
+                        "x": 69.304822,
+                        "y": 85.946019
+                    },
+                    "uuid": "491d394f-76a1-41c8-8584-1e0079225168"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 D111",
+                    "pos": {
+                        "x": 67.871614,
+                        "y": 85.919317
+                    },
+                    "uuid": "99c3433e-8245-4481-91f5-f57171ff3935"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0000 mm)",
+            "items": [
+                {
+                    "description": "R93 的參考欄位",
+                    "pos": {
+                        "x": 69.304822,
+                        "y": 85.946019
+                    },
+                    "uuid": "491d394f-76a1-41c8-8584-1e0079225168"
+                },
+                {
+                    "description": "D111 的參考欄位",
+                    "pos": {
+                        "x": 68.681614,
+                        "y": 85.179317
+                    },
+                    "uuid": "574de9a1-1153-4f2d-ab26-bba81dfac702"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0482 mm)",
+            "items": [
+                {
+                    "description": "D111 的參考欄位",
+                    "pos": {
+                        "x": 68.681614,
+                        "y": 85.179317
+                    },
+                    "uuid": "574de9a1-1153-4f2d-ab26-bba81dfac702"
+                },
+                {
+                    "description": "F.Silkscreen 上的 線段 R93",
+                    "pos": {
+                        "x": 69.54208,
+                        "y": 85.038519
+                    },
+                    "uuid": "671032f4-4ca9-4a35-915d-1ff136e0b04a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (電路板設定中的 \"絲印\" 約束 間隙 0.1000 mm; 實際 0.0614 mm)",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 線段 D107",
+                    "pos": {
+                        "x": 55.709454,
+                        "y": 90.082039
+                    },
+                    "uuid": "3e40c84d-2b76-4b08-a8dc-37c059f13587"
+                },
+                {
+                    "description": "D107 的參考欄位",
+                    "pos": {
+                        "x": 54.084454,
+                        "y": 89.272039
+                    },
+                    "uuid": "e2203eed-cc51-45a3-bf7f-11cd7ffbcb9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

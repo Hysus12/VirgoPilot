@@ -1,0 +1,33 @@
+Drill report for Virgo-Pilot.kicad_pcb
+Created on 2026-09-25T02:10:05
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  GND_TOP                   in1
+    L3 :  In2.Cu                    in2
+    L4 :  In3.Cu                    in3
+    L5 :  GND_BOTTOM                in4
+    L6 :  B.Cu                      back
+
+
+Drill file 'Virgo-Pilot-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (42 holes))
+    T2  0.300mm  0.0118"  (590 holes))
+    T3  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+    T4  1.000mm  0.0394"  (35 holes))
+    T5  1.750mm  0.0689"  (2 holes))
+
+    Total plated holes count 673
+
+
+Drill file 'Virgo-Pilot-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.650mm  0.0256"  (2 holes))
+    T2  2.200mm  0.0866"  (4 holes))
+    T3  3.200mm  0.1260"  (4 holes))
+
+    Total unplated holes count 10

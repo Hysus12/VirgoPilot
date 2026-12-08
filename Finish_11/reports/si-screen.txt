@@ -1,0 +1,52 @@
+GND plane coverage (KiCad refill):
+   In1.Cu     7985 mm2  =  88.7 % of the board
+   In4.Cu     7985 mm2  =  88.7 % of the board
+   F.Cu        371 mm2  =   4.1 % of the board
+   B.Cu          0 mm2  =   0.0 % of the board
+
+group                net                len  no-plane    to SW  close parallel run (same layer)
+USB (connector side) USB_CONN_DP     102.5     2.6mm     5.9mm  PWM_OUT3 27.0mm                    <RETURN> <XTALK>
+USB (connector side) USB_CONN_DM     103.8     0.4mm     7.4mm  -                                  
+USB (STM32)          USB_DP           36.9     0.4mm    17.1mm  -                                  
+USB (STM32)          USB_DM           37.7     0.5mm    16.7mm  -                                  <RETURN>
+USB (ESP32)          ESP_USB_DP        4.0     0.0mm    23.5mm  -                                  
+USB (ESP32)          ESP_USB_DM        3.9     0.4mm    22.5mm  -                                  
+HSE 25 MHz clock     HSE_OSC_OUT       4.5     1.1mm    10.2mm  -                                  <RETURN>
+HSE 25 MHz clock     HSE_BYPASS_IN    20.3     0.5mm     9.1mm  -                                  <RETURN>
+microSD              SD_CK             7.3     0.0mm    12.3mm  -                                  
+microSD              SD_CLK_CARD      81.6     2.1mm    14.0mm  -                                  <RETURN>
+microSD              SD_CMD           74.2     4.6mm     9.6mm  -                                  <RETURN>
+microSD              SD_D0            90.3     5.6mm    20.2mm  PWM_OUT5 18.2mm                    <RETURN> <XTALK>
+microSD              SD_D1            79.3     4.5mm    19.7mm  PWM_OUT7 0.9mm, SD_CLK_CARD 0.4mm  <RETURN>
+microSD              SD_D2            82.1     1.5mm     8.4mm  SD_CLK_CARD 0.0mm                  <RETURN>
+microSD              SD_D3            82.5     1.0mm     8.4mm  SD_CLK_CARD 11.2mm, SD_CK 3.3mm    <RETURN> <XTALK>
+IMU SPI              BMI088_SCK       53.9     2.5mm     7.8mm  EXT_SPI_SCK 14.5mm                 <RETURN> <XTALK>
+IMU SPI              BMI088_MOSI      53.1     1.0mm     7.5mm  EXT_SPI_SCK 19.4mm, BMI088_SCK 2.0mm <RETURN> <XTALK>
+IMU SPI              BMI088_MISO      49.2     4.2mm     8.2mm  BMI088_SCK 6.7mm                   <RETURN> <XTALK>
+IMU SPI              BMI088_ACCEL_CS   40.7     4.5mm    25.3mm  -                                  <RETURN>
+IMU SPI              BMI088_GYRO_CS   64.5     0.0mm    24.7mm  -                                  
+Baro I2C             BARO_I2C_SCL     56.1     1.5mm     4.5mm  -                                  <RETURN>
+Baro I2C             BARO_I2C_SDA     66.0     0.4mm     4.3mm  SD_CK 0.2mm                        
+Analog               VBAT_MON        158.3     6.9mm     3.3mm  ESP_SPI_SCK 1.8mm                  <RETURN>
+Analog               VBAT_DIV         28.3     0.0mm     0.8mm  -                                  <SW>
+Analog               EXT_ADC0         48.8     2.6mm    16.6mm  HSE_BYPASS_IN 4.0mm                <RETURN> <XTALK>
+Analog               EXT_ADC1         41.5     1.5mm    18.8mm  PWM_OUT6 4.9mm                     <RETURN> <XTALK>
+Analog               EXT_ADC2         39.7     0.3mm    19.3mm  -                                  
+Analog               EXT_ADC3         26.9     5.3mm    16.0mm  -                                  <RETURN>
+Analog               ADC_CONN0         8.5     0.0mm    43.7mm  -                                  
+Analog               ADC_CONN1        19.3     0.0mm    38.0mm  -                                  
+Analog               ADC_CONN2        11.1     0.0mm    44.2mm  -                                  
+Analog               ADC_CONN3        64.3     2.1mm    17.3mm  PWM_OUT6 1.4mm                     <RETURN>
+GNSS                 GNSS_UART_TX    104.1     9.2mm    10.4mm  -                                  <RETURN>
+GNSS                 GNSS_UART_RX     86.9     4.2mm    16.1mm  -                                  <RETURN>
+GNSS                 GNSS_PPS         71.7     1.8mm    11.3mm  -                                  <RETURN>
+CAN logic            CAN1_TX         116.7     4.4mm    13.4mm  -                                  <RETURN>
+CAN logic            CAN1_RX          76.6     1.4mm    13.9mm  SD_CK 0.3mm                        <RETURN>
+CAN logic            CAN2_TX         102.8     6.6mm     4.9mm  EXT_SPI_SCK 16.1mm, PWM_OUT6 14.6mm <RETURN> <XTALK>
+CAN logic            CAN2_RX          61.7     2.0mm     5.4mm  EXT_SPI_SCK 10.0mm                 <RETURN> <XTALK>
+CAN bus              CAN1_H           48.6     0.0mm     7.3mm  -                                  
+CAN bus              CAN1_L           33.4     0.3mm    21.9mm  -                                  
+CAN bus              CAN2_H           39.1     0.6mm    38.9mm  -                                  <RETURN>
+CAN bus              CAN2_L           48.0     0.3mm    39.5mm  PWM_OUT6 6.3mm                     <XTALK>
+Reset/boot           NRST            160.0     5.0mm     9.0mm  PWM_OUT1 57.1mm, HSE_BYPASS_IN 0.8mm <RETURN> <XTALK>
+Reset/boot           BOOT0            95.3     2.3mm     3.7mm  -                                  <RETURN>

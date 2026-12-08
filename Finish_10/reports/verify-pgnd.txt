@@ -1,0 +1,32 @@
+F.Cu GND copper: before 0.0 mm2 -> after 371.3 mm2
+
+pre-existing F.Cu islands (filled area before -> after):
+   2V8_SENSOR      7.220 ->    7.220   shape diff 0.000 mm2
+   3V3_ANALOG      6.540 ->    6.540   shape diff 0.000 mm2
+   3V3_MAIN      116.727 ->  116.727   shape diff 0.000 mm2
+   3V3_SD          5.862 ->    5.862   shape diff 0.000 mm2
+   3V3_WIFI       62.181 ->   62.181   shape diff 0.000 mm2
+   5V_BAT         27.402 ->   27.402   shape diff 0.000 mm2
+   5V_SYS         15.893 ->   15.893   shape diff 0.000 mm2
+   VBAT_FUSED     34.260 ->   34.260   shape diff 0.000 mm2
+   VBAT_RAW        9.026 ->    9.026   shape diff 0.000 mm2
+
+regulator grounds:
+   U20 .9  in GND pour: True   nearest GND via 2.78 mm
+   U20 .1  in GND pour: True   nearest GND via 0.64 mm
+   U22 .4  in GND pour: True   nearest GND via 0.65 mm
+   U23 .4  in GND pour: True   nearest GND via 0.66 mm
+   C1  .2  in GND pour: True   nearest GND via 0.94 mm
+   C2  .2  in GND pour: True   nearest GND via 0.78 mm
+   C5  .2  in GND pour: True   nearest GND via 0.90 mm
+   C6  .2  in GND pour: True   nearest GND via 0.92 mm
+   C7  .2  in GND pour: True   nearest GND via 0.88 mm
+   C8  .2  in GND pour: True   nearest GND via 0.91 mm
+   C11 .2  in GND pour: True   nearest GND via 0.96 mm
+   C13 .2  in GND pour: True   nearest GND via 4.89 mm
+   C14 .2  in GND pour: True   nearest GND via 0.98 mm
+   C15 .2  in GND pour: True   nearest GND via 0.84 mm
+   C17 .2  in GND pour: True   nearest GND via 1.22 mm
+   C18 .2  in GND pour: True   nearest GND via 0.84 mm
+
+islands changed: 0

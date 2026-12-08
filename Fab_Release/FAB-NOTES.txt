@@ -1,0 +1,111 @@
+================================================================
+ VIRGO-PILOT  Rev A   -  PCB FABRICATION NOTES / 製板注意事項
+================================================================
+Board      : 72.00 x 125.00 mm, corner radius R1.5 mm
+             72.00 x 125.00 mm，圓角 R1.5 mm
+Layers     : 6 copper (F.Cu / In1 / In2 / In3 / In4 / B.Cu)
+Thickness  : 1.60 mm +/-10%  (copper + dielectric, excl. solder mask)
+Material   : FR-4, Tg >= 150 C
+Copper     : outer 35 um (1 oz), inner 18 um (0.5 oz)
+Finish     : ENIG  (Au 0.05-0.10 um over Ni 3.0-6.0 um)
+Solder mask: BLACK, both sides, LPI
+Silkscreen : WHITE, BOTH SIDES
+Quantity   : Per purchase order (not specified by this engineering package)
+
+----------------------------------------------------------------
+ 1. VIAS IN PADS - MUST BE FILLED AND CAPPED
+    PAD 內導孔 - 必須樹脂塞孔並電鍍蓋孔
+----------------------------------------------------------------
+There are FOUR vias located inside SMD pads:
+
+      C67 pad 1     X 45.400  Y 101.250
+      C68 pad 2     X 38.950  Y 102.700
+      R60 pad 2     X 50.700  Y  82.200
+      U9  pad 2     X 10.600  Y 107.450
+
+These MUST be resin filled and cap plated, IPC-4761 Type VII.
+Residual dimple / bump <= 0.025 mm.
+
+*** UNFILLED VIAS IN THESE PADS ARE NOT ACCEPTABLE. ***
+Open vias here will wick the solder out of the joint during
+reflow and produce starved or open joints.
+
+以上四處導孔位於 SMD 焊盤內，必須樹脂塞孔＋電鍍蓋孔（IPC-4761
+Type VII），殘留凹凸 <= 0.025 mm。不可使用未填充導孔，否則回流
+焊時焊錫會被孔吸走造成空焊。
+
+----------------------------------------------------------------
+ 2. SILKSCREEN ON BOTH SIDES - DO NOT OMIT THE BOTTOM
+    絲印雙面都要印 - 不可省略背面
+----------------------------------------------------------------
+The BOTTOM silkscreen carries the product logo artwork.
+Minimum silkscreen feature is 0.17 mm.
+Silkscreen has already been clipped clear of all solder-mask
+openings in the supplied Gerbers. Advise if CAM needs further clipping;
+do not shrink functional copper or mask features without review.
+
+背面字符層有標誌圖形，不可只印正面。最小字符特徵 0.17 mm。
+Gerber 出圖時已做防焊扣除；若 CAM 仍需處理請先回報。
+
+----------------------------------------------------------------
+ 3. PLATED SLOTS AT J2 (USB-C)
+    J2 電鍍長孔
+----------------------------------------------------------------
+Four plated slots, output as routed-slot records in the PTH
+drill file:
+      2 x  0.60 x 1.70 mm
+      2 x  0.60 x 1.20 mm
+Plus two 0.65 mm NON-plated locating holes.
+
+----------------------------------------------------------------
+ 4. NON-PLATED HOLES - DO NOT PLATE
+    非電鍍孔 - 不可電鍍
+----------------------------------------------------------------
+      4 x 3.20 mm   (J1 mounting)
+      4 x 2.20 mm   (H1-H4 board mounting)
+      2 x 0.65 mm   (J2 locating pegs)
+They are in the separate NPTH drill file.
+
+----------------------------------------------------------------
+ 5. DESIGN RULES USED (all verified clean)
+----------------------------------------------------------------
+      minimum track width           0.150 mm
+      minimum clearance             0.150 mm
+      minimum drill                 0.300 mm
+      minimum annular ring          0.150 mm
+      drill to copper               0.200 mm
+      drill to drill                0.250 mm
+      copper to board edge          0.300 mm
+      vias                          0.600 / 0.300 mm, all through
+      blind / buried / micro vias   NONE
+
+----------------------------------------------------------------
+ 6. ELECTRICAL TEST
+----------------------------------------------------------------
+100% electrical test against the supplied IPC-D-356 netlist
+(data/Virgo-Pilot.d356).
+
+----------------------------------------------------------------
+ 7. IMPEDANCE
+----------------------------------------------------------------
+NOT controlled on this revision.
+USB D+/D- are 0.188 mm on F.Cu over the In1.Cu ground plane,
+Existing 85-90 ohm estimate is UNVERIFIED; vendor stackup/field-solver
+confirmation is required before claiming controlled impedance.
+If controlled impedance is ordered, target 90 ohm +/-10%
+differential and advise the adjusted trace geometry BEFORE build.
+
+本版不做阻抗管控。若要管控請指定 90 ohm +/-10% 差動，並在投產前
+回覆調整後的線寬。
+
+----------------------------------------------------------------
+ 8. ACCEPTANCE
+----------------------------------------------------------------
+Workmanship and acceptance per IPC-A-600 Class 2.
+
+================================================================
+ Drawing carries the original process notes; this Finish_08 sheet adds
+the explicit UNVERIFIED disposition of the old impedance estimate.
+ If anything in the data conflicts with this sheet, ASK BEFORE
+ BUILDING.  以上注意事項亦印於製造圖；資料如有衝突請先詢問再投產。
+================================================================

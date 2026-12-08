@@ -1,0 +1,6 @@
+(version 1)
+# Conservative through-hole process. No inherited BGA-local exceptions.
+(rule "Pilot copper clearance" (constraint clearance (min 0.15mm)))
+(rule "Pilot drill to copper" (constraint hole_clearance (min 0.20mm)))
+(rule "Pilot hole separation" (constraint hole_to_hole (min 0.25mm)))
+(rule "Pilot annular ring" (constraint annular_width (min 0.15mm)))

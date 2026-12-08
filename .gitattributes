@@ -1,0 +1,10 @@
+# Release manifests use byte hashes. Preserve exact line endings on checkout.
+* -text
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_mod -text
+*.kicad_sym -text
+*.pdf binary
+*.zip binary
+*.png binary
+*.step binary

@@ -1,0 +1,9 @@
+{
+  "release": "Finish_08",
+  "board_sha256": "c8b71933310a4483a5217675bbd55745aeb6910e94958d47dd9fb91fb7680b89",
+  "syntax": "legacy 20241229",
+  "parser_policy": "Old KRT must not load native transforms. Historical 256-part parser fixture is not current release validation.",
+  "validation": "../Finish_08/reports/package-verification.json",
+  "footprints": 260,
+  "pads": 998
+}

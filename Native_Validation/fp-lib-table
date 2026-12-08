@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Virgo-Pilot") (type "KiCad") (uri "${KIPRJMOD}/Virgo-Pilot.pretty") (options "") (descr "Project-local copies of KiCad library footprints")))

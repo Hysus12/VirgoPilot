@@ -1,0 +1,544 @@
+{
+  "release": "Finish10",
+  "raw_board_sha256": "1375711d9190023a4f1c3a980eb1f659f255ba1940307fcbfd4cb0764cab3f48",
+  "native_board_sha256": "493ec80e2faacd577e3e01d96361bbd3eb5692686af8a8061ee0daf19ff49b06",
+  "source_files": [
+    {
+      "path": "01_01_Input_Power_01.kicad_sch",
+      "sha256": "83c55dd3d04db6f1546a006f7b5166623060e0b2cbb079537e00ffb0f911dc05"
+    },
+    {
+      "path": "01_01_Input_Power_02.kicad_sch",
+      "sha256": "df43650f2da78bef138788b0b372362fdded8b2cab668d3c15c8fca92f56ed32"
+    },
+    {
+      "path": "01_01_Input_Power_03.kicad_sch",
+      "sha256": "ec87025b037a37d42d0b57e14d4f1421f8a335dae210f65e91895d5ee92e93bc"
+    },
+    {
+      "path": "02_02_Logic_Supplies_01.kicad_sch",
+      "sha256": "49449e9e2d81c4466f5e8790c7166a88b1261ec9276e07a78b32d34cab3f10eb"
+    },
+    {
+      "path": "02_02_Logic_Supplies_02.kicad_sch",
+      "sha256": "4afce47ba7f5a5b746e8981c731aa9825e52a2541f72bbcccca50419802b9bd1"
+    },
+    {
+      "path": "03_03_STM32_Core_01.kicad_sch",
+      "sha256": "38d473bf9ed77b59b744c246cefe3e5ed09103c27caf7c11009c3e6a3d371c34"
+    },
+    {
+      "path": "03_03_STM32_Core_02.kicad_sch",
+      "sha256": "df6a0b0249ffb62c1fd0b87989f02c62e76200c9a5caae716a2b81c30b188621"
+    },
+    {
+      "path": "03_03_STM32_Core_03.kicad_sch",
+      "sha256": "749c0de038a2d09d222bec93f9ae8ce49b3ad73fce2c278aca2d5c6690e8d1e3"
+    },
+    {
+      "path": "03_03_STM32_Core_04.kicad_sch",
+      "sha256": "8dd00c16179a6dbeed02775ab07df6a4c83ba25e5f500ed7af3b742ea7fdf0af"
+    },
+    {
+      "path": "04_04_WiFi_Debug_01.kicad_sch",
+      "sha256": "7198d47d4589c2b0df0fd349cf4a280675b49ab84d4cb01f043733e86c5b3e98"
+    },
+    {
+      "path": "04_04_WiFi_Debug_02.kicad_sch",
+      "sha256": "d2aaca5b171c235ee4eaa0a8d14ed7457d54ed6da1b7be58e399350b47cd67dc"
+    },
+    {
+      "path": "04_04_WiFi_Debug_03.kicad_sch",
+      "sha256": "173cb0c2b39827c3168179e7c9f7029ce1ddac8b78492cfa9ed78a17be40535c"
+    },
+    {
+      "path": "05_05_USB_Provisioning_01.kicad_sch",
+      "sha256": "5dd0318bdf502b323f6ee4278d6ee9b4b86862cd784a595fb087e68ad7f33e04"
+    },
+    {
+      "path": "06_06_Sensors_01.kicad_sch",
+      "sha256": "f39dbe1fdd27d69af57d6050904bd279f24485f4c12e42d079dde08b0440f134"
+    },
+    {
+      "path": "07_07_Data_Logging_01.kicad_sch",
+      "sha256": "880d02d71e69377eb313c1e9de0f3eff2f120b68ce57a027cc6ea9e3b556fe26"
+    },
+    {
+      "path": "07_07_Data_Logging_02.kicad_sch",
+      "sha256": "26b6efb958579adb161aa8532a343a076c0f4502b8a5bc8ceb2b77b5a4318e0a"
+    },
+    {
+      "path": "08_08_CAN_FD_01.kicad_sch",
+      "sha256": "a72da35b1034537bcdd59eceaf4e9bd240053d17a04e38c89130f2316bbe784a"
+    },
+    {
+      "path": "08_08_CAN_FD_02.kicad_sch",
+      "sha256": "e0b2f5575010c21d3aabbe93ef9d5fc230a5440be63d84cdb834443d360b9a36"
+    },
+    {
+      "path": "09_09_Actuator_IO_01.kicad_sch",
+      "sha256": "110ec9d3304f4b9d1368315e95891d40af6c72b7951233f49fdd6d085fa21aab"
+    },
+    {
+      "path": "09_09_Actuator_IO_02.kicad_sch",
+      "sha256": "f58dc6b3cb22f06fbba5fa3c08f396a3257027c06483432e476b7ed0cd043ede"
+    },
+    {
+      "path": "09_09_Actuator_IO_03.kicad_sch",
+      "sha256": "b92c927b8deea35690f7f834da8d817fc7aa46ac207b5616e7bfd6d18ccce571"
+    },
+    {
+      "path": "09_09_Actuator_IO_04.kicad_sch",
+      "sha256": "020cd664a13ad84ba7afb219368033c6da82e3e3d915cd12fda3b47b5c1521d8"
+    },
+    {
+      "path": "10_10_Expansion_01.kicad_sch",
+      "sha256": "c590f03b4f4d2e0c0569be80884ded95355fd86c3caada0f9a9f8d59c91ab239"
+    },
+    {
+      "path": "10_10_Expansion_02.kicad_sch",
+      "sha256": "1f44a49d97fe3455e396ae30cefb480cc3d8a410d7ab0641a7024c99009fd0f4"
+    },
+    {
+      "path": "10_10_Expansion_03.kicad_sch",
+      "sha256": "6aed1e46d2e6dfd194137ee7e08ea30baf1171feace93496533593feb3ef7e77"
+    },
+    {
+      "path": "10_10_Expansion_04.kicad_sch",
+      "sha256": "02059f641527f5aa2208049f70b61e4961be8415c2d2a478e509ce92c62f51d9"
+    },
+    {
+      "path": "11_11_Mechanical_01.kicad_sch",
+      "sha256": "7c6544893cf1745cca54493859170ba20540063c0ad08bbfe15afa9ebc93d2f4"
+    },
+    {
+      "path": "Virgo-Pilot.kicad_dru",
+      "sha256": "dc17ac5d0600f6ef8463d14bbba2242bc47565a4353813b6b781832e87b7df75"
+    },
+    {
+      "path": "Virgo-Pilot.kicad_pcb",
+      "sha256": "1375711d9190023a4f1c3a980eb1f659f255ba1940307fcbfd4cb0764cab3f48"
+    },
+    {
+      "path": "Virgo-Pilot.kicad_pro",
+      "sha256": "3afb3ea075c6caa05f6b9be869cb1a93090bad02b7eebc8191f4a96caf99dc8a"
+    },
+    {
+      "path": "Virgo-Pilot.kicad_sch",
+      "sha256": "997220d2f12f408d6b994cdaa1ed5b362dd1ff6065ce7e1794a900d2b4355bdc"
+    },
+    {
+      "path": "Virgo-Pilot.kicad_sym",
+      "sha256": "fd0ef8895072e8b7ca21ac23273c1555de3683570ba1435f0c561d03b17be6c2"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/BMP390_LGA10.kicad_mod",
+      "sha256": "41d054979338a4df48fce79a1ae2ed10334aa1b287b3fed1a8b13bfc9ba9c33e"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/Bosch_LGA-16_4.5x3mm_P0.5mm_LayoutBorder7x1y_ClockwisePinNumbering.kicad_mod",
+      "sha256": "4ba472ce2a3cefbef1a9d6c43dbdb7a99d9139acc481c3c4c95d301cf9f8db64"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/C_0603_1608Metric.kicad_mod",
+      "sha256": "00ab97d7622b3b1207085437215e3987f142a70227abc3f35db6f086e5e3c6e4"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/C_0805_2012Metric.kicad_mod",
+      "sha256": "989e583c2f16ed79f87d7ee727ceba70ec1a4d998680a4f7e8f81f11362e035f"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/C_1206_3216Metric.kicad_mod",
+      "sha256": "3dc128e99e6c1083af302557a2c6f18133a9d0e52917681da3a7c0e0a55dec7a"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/C_1210_3225Metric.kicad_mod",
+      "sha256": "8cf6929cae32cc960e23446ab2a915e485a420a0dcdf20c11d136d1f8ba1fa70"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/D_SMB.kicad_mod",
+      "sha256": "c50bfaf6e3d5dd646b742a05c702b0475e0c0179476e31f34177186382543b0f"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/D_SOD-123.kicad_mod",
+      "sha256": "37341836d60250168f91dae9f6bdb6f061cfeb7c25a4900c0fc71372a66371ba"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/D_SOD-882.kicad_mod",
+      "sha256": "594d7295286bc26a82508af228b06d1bdfaf5490d200030cec13bb0234b0ee7e"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/ESP32-S3-WROOM-1.kicad_mod",
+      "sha256": "50f6fe3feb5a9b99e1d2ce57d932482f6946ab11b41aa03acab73e18b0a148b0"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/ESP32-S3-WROOM-1_NoThermalDrills.kicad_mod",
+      "sha256": "88741fa22a3281489ebba90f841e6603d4e4e2c2aa3c9f0021587b4a4d267dd1"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/Fuse_1206_3216Metric.kicad_mod",
+      "sha256": "31a9ecebdc759dd1f9759123ee2b98fd1a96b5b48c138d6fdf86611b391689ab"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical.kicad_mod",
+      "sha256": "9edb26a4682f478c211ed98886cfb3823e6cf9f641affcea890c23cf31e5a67d"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical.kicad_mod",
+      "sha256": "798a983bcddf8d57c403a0c40a298196690f5293602179bec53218d98858f229"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical.kicad_mod",
+      "sha256": "a3ae81e40e3ea3caab88be0da31098aea74aa8f87a3f54b49787cbff788490f4"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/L_Coilcraft_MSS1210-XXX.kicad_mod",
+      "sha256": "22b912fa73cb697b7c245253fc336ea9944ba73db146816668d4f9624103d8ea"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/L_Coilcraft_MSS1278H-XXX.kicad_mod",
+      "sha256": "5451cdd7f7fb06f3d47d28ed74a9c1b4b6a24c680e3acb36c45ae0c70ff27d86"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/L_Wuerth_MAPI-4030.kicad_mod",
+      "sha256": "54e9755163af9fe600b672f0eaf80bd86219d65ebcd0c6127ae812135443072f"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/L_Wuerth_MAPI-5030.kicad_mod",
+      "sha256": "a5f23724eeb088fbfde7a84884073a9be6605dffc81126afe36ac6ef8c0cc8a8"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/LED_0603_1608Metric.kicad_mod",
+      "sha256": "1ca88c62f0b416b77c5bd816f333949866827c2774eff6b2403b22e810fe230a"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/LQFP-144_20x20mm_P0.5mm.kicad_mod",
+      "sha256": "7525fd1c7953ffe8ea2146d89db0f062a1a45652f65a7a439b5bdb8613167090"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/microSD_HC_Hirose_DM3D-SF.kicad_mod",
+      "sha256": "29c431075b0c966f5a852c5a60fea9c68d687c8a8aa03660e85c8aec7378a9a4"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/MountingHole_2.2mm_M2.kicad_mod",
+      "sha256": "62c28789f21e5d40779e2b9d1eb75059655fd395cf51166601381d60cd636adc"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm.kicad_mod",
+      "sha256": "1fb09c39ad04a5f3a9de7996b38fb546f01718d4ec024fd1999f4bf3c9d50a8b"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "sha256": "2d548b43b0d9e6181b4c813063ca7353f52842a07a9e6d2cc189583912a3a600"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod",
+      "sha256": "c97777c29572954b70ed827a2ebb3f28281210d248963daa01bfdcf41a708f5c"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod",
+      "sha256": "94e9cf46dd62cfa50599224ee5d11b7dedaf33652bef86f93c2ec0fe9a895515"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/PinHeader_1x05_P2.54mm_Vertical.kicad_mod",
+      "sha256": "0dc9bebe2ded61954486ada6fc07983f58844f0be878f996325bb8312625db01"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/PinHeader_1x07_P2.54mm_Vertical.kicad_mod",
+      "sha256": "b1a1ae4db11696ffc2a2c697a78cff65e555d50d8e02594fd20608a22b2e570e"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/R_0603_1608Metric.kicad_mod",
+      "sha256": "4d56c26dbc2b4bd8cbbc21091fa95eca994e0513afe3d77f389340922675ba10"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
+      "sha256": "0c358836ee04891a189417a0ca165af62dd2f9c598b1d6a8ff790dce44a39d8b"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm_Relief2x.kicad_mod",
+      "sha256": "0ac07a81be95ca095c71f2a62a77cbb002ffb1c2c975be01e264e57148a0f910"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SOT-223-3_TabPin2.kicad_mod",
+      "sha256": "beac70e3d7d53ebfe7a63cc1583a720cfcab314873c01d8d3c55cf81147e99d3"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SOT-23-5.kicad_mod",
+      "sha256": "f914236f2863ceda7d25dcf04b11c83ce998c340502d2332e9b9bbca2a1abaaa"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SOT-23-6.kicad_mod",
+      "sha256": "ab08f7ca31ce91abdd5443db36563f37253552f9008f0e16a3c89e0f516278b3"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SOT-23.kicad_mod",
+      "sha256": "1ffb0c633839fc1f8bea3920a58561554dcc937425b82eb2b241b295dea83e90"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SOT-363_SC-70-6.kicad_mod",
+      "sha256": "8ab95ecdbd19ff83106f449536c31e8e5f985096d95b450c349d1f980a6e8581"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/SOT-583-8.kicad_mod",
+      "sha256": "15f568246bfdaff61c02bb535e9c3600e66303eb17256df7f1ed34d161bc2433"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/TestPad_1x02_P2.54mm.kicad_mod",
+      "sha256": "94399e52ff974908fa6f9258a9132cbdc752bb52f88aa9ca459589f26895a28a"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm.kicad_mod",
+      "sha256": "5e818ff7c4d286796c1eeafa7c53629db26f9f34de75da40872ae8a65753ef2f"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/TSOT-23-6.kicad_mod",
+      "sha256": "5990e4f8f20c8aa4c39db854bcd8bc1e0276622170f26902a0e472dd8e168cf0"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod",
+      "sha256": "9b41b13a197d061d324948a885bdd40fddfca3cd5dbbb5d3d6b2d560bb194ba4"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/USB_C_HRO_EdgeSafeSilk.kicad_mod",
+      "sha256": "da67bf06d0973217ee66cc1386ef49eb2cb8b2bae039e5034c091f54c4417557"
+    },
+    {
+      "path": "Virgo-Pilot.pretty/USB_C_Receptacle_HRO_TYPE-C-31-M-12.kicad_mod",
+      "sha256": "3bc8cf89c9c4ce5e16908d639d0925fcd187ce83e3158b093c7a577c0a8630e6"
+    }
+  ],
+  "files": [
+    {
+      "path": "assembly/assembly-bottom.pdf",
+      "sha256": "9066969799059dd05f7fab58ba312e6ca74e3022bc727ea063f6d99addeb6e3a",
+      "bytes": 224848
+    },
+    {
+      "path": "assembly/assembly-top.pdf",
+      "sha256": "79099945d86c8773072014dfdcf0849696097d7171e1413953a23e06e0f3d070",
+      "bytes": 539609
+    },
+    {
+      "path": "assembly/Virgo-Pilot-all-pos.csv",
+      "sha256": "ce8c379cee74043cd0c9789fc221033ad5a0af6a76d2baa3f91d5b26ece30810",
+      "bytes": 19500
+    },
+    {
+      "path": "assembly/Virgo-Pilot-bom-grouped.csv",
+      "sha256": "6211301633144823de2c673817ec2f959fb9cd50f68cbfe38c747cd2c577608c",
+      "bytes": 8513
+    },
+    {
+      "path": "assembly/Virgo-Pilot-bom.csv",
+      "sha256": "061e97031a14b0d0f09c7f5f1ac87bad7b46a90ed207701718fae4bad103bab6",
+      "bytes": 15133
+    },
+    {
+      "path": "assembly/Virgo-Pilot-smd-pos.csv",
+      "sha256": "52873627f7379b161a41d25905642d1f5bf4cf822f3d8eb092a2b03cf489b843",
+      "bytes": 18281
+    },
+    {
+      "path": "data/Virgo-Pilot-odb.zip",
+      "sha256": "7aafec1346040b8a6c1e03d4f8bd0500285c1c91271b2411c5f68a39ddb689a7",
+      "bytes": 781646
+    },
+    {
+      "path": "data/Virgo-Pilot.d356",
+      "sha256": "03bce09f6cd0208683b537f21a8333f2fdfb1d935391fcc5cc3b6fa5ca564ac3",
+      "bytes": 117126
+    },
+    {
+      "path": "data/Virgo-Pilot.xml",
+      "sha256": "fd3082791094b35d46dcc74d49900f7d575a0a071fdf288c26d4fe8f65abb20b",
+      "bytes": 12983312
+    },
+    {
+      "path": "doc/board-stats.txt",
+      "sha256": "ee9ceebbaa09038ac812c5863a913fce17dd09f20b8b4c3b4853c530706f40c2",
+      "bytes": 2049
+    },
+    {
+      "path": "doc/boot-sanity.md",
+      "sha256": "ae28696cc34b64829508b5f558add70206c831ad25137d5a663df7dbf9251f62",
+      "bytes": 2934
+    },
+    {
+      "path": "doc/boot-supervisor-check.md",
+      "sha256": "d27ec1352a11f90fe3c0a73e9fd91a99ec54588238a6550aee34359f852776f3",
+      "bytes": 1653
+    },
+    {
+      "path": "doc/CONNECTOR-PINOUT.md",
+      "sha256": "950bf2d7037ff597007a37eb54f37ca3814d64e2013d80fac7b9063ac37340a7",
+      "bytes": 2611
+    },
+    {
+      "path": "doc/drawing-review.md",
+      "sha256": "01a8a7c744f57caf85d5190c803467274600c7b491ad673eeb513f45cb096aa7",
+      "bytes": 1974
+    },
+    {
+      "path": "doc/fabrication-drawing.pdf",
+      "sha256": "5db35f490b49d535c5e4173f4afb27b7213a206ccd9d6583baf877eb03cd7818",
+      "bytes": 243221
+    },
+    {
+      "path": "doc/FIRMWARE-NOTES.md",
+      "sha256": "14e92db957d3ee75765137b1d325d0d769d2ae9cb3bbe143fabd45fbec15545a",
+      "bytes": 3717
+    },
+    {
+      "path": "doc/interface-assembly-audit.md",
+      "sha256": "9339cdd6037c945413598e95800e26cab916040c6a92429acf46bde5d92f4713",
+      "bytes": 5122
+    },
+    {
+      "path": "doc/layers.pdf",
+      "sha256": "44637dd38fed436f74f5532e49f1446d8305f3bffbea38252a2648e639d68092",
+      "bytes": 1112113
+    },
+    {
+      "path": "doc/PIN-REVIEW.md",
+      "sha256": "0952f6f3a5ed5bb871333c363a388b5407c23e63978e99b6390876e5d4d2a091",
+      "bytes": 6040
+    },
+    {
+      "path": "doc/power-evidence.md",
+      "sha256": "8904f0187acad5daf435b0fb2125b95141038809fe3e1898bc68951fdfafb63d",
+      "bytes": 9159
+    },
+    {
+      "path": "doc/POWER-REVIEW.md",
+      "sha256": "3f7809cc957e8fd3a678db30947ea9150432aa3dc2eae44ae45f9c070dea2776",
+      "bytes": 6731
+    },
+    {
+      "path": "doc/RELEASE-REVIEW.md",
+      "sha256": "8d0f6fe3ebef08971ff2ae949f6c9592f8ebd417f5500cdae8d9b665f673feda",
+      "bytes": 5967
+    },
+    {
+      "path": "doc/schematic.pdf",
+      "sha256": "4d05fa077a719b746e51d119a333731f0f291dc1663d88c5b4c2c633ccc8bf23",
+      "bytes": 977780
+    },
+    {
+      "path": "doc/stackup.txt",
+      "sha256": "06e5643ec89a1fda5a840f82b79386a246ba9ceb232f6b64539f6f594dea71ad",
+      "bytes": 1191
+    },
+    {
+      "path": "doc/Virgo-Pilot.step",
+      "sha256": "ec01089fcb2fced9de10adb994782fbed3347e587f39fb5b55b12e420e270b83",
+      "bytes": 12117594
+    },
+    {
+      "path": "drill/drill-report.txt",
+      "sha256": "56223b0f20b8036126097313a9f9f963a5f94a9a11d895d4eee78520e90a1331",
+      "bytes": 1061
+    },
+    {
+      "path": "drill/Virgo-Pilot-NPTH-drl_map.pdf",
+      "sha256": "7129d5adde30d702b91e921520ad0010bf8d7e18b030d38e02408f8c2f9f10a3",
+      "bytes": 14009
+    },
+    {
+      "path": "drill/Virgo-Pilot-NPTH.drl",
+      "sha256": "06a34fc9cb2ec7d0ef1c1f3ca272469e4b81c72c25a3444a61025d77685e60ae",
+      "bytes": 643
+    },
+    {
+      "path": "drill/Virgo-Pilot-PTH-drl_map.pdf",
+      "sha256": "2aaa0d648e627b23c2de77b53be60d44bb930e07cfbd6fee5cae559e3c120fe9",
+      "bytes": 54557
+    },
+    {
+      "path": "drill/Virgo-Pilot-PTH.drl",
+      "sha256": "adc601316ce48300b561b916fb8f9a026ff6804a558a271651cde51b4975e3ea",
+      "bytes": 11799
+    },
+    {
+      "path": "FAB-NOTES.txt",
+      "sha256": "83440bea17d539a1e8b18a95ac6c9e240db372173398f4378982e58fec4bf3ec",
+      "bytes": 5191
+    },
+    {
+      "path": "gerber/Virgo-Pilot-B_Cu.gbl",
+      "sha256": "97199a85ed3b6e43cebe0d89cd9171ce52d29af81d3e37129e4dec9e9722b407",
+      "bytes": 66891
+    },
+    {
+      "path": "gerber/Virgo-Pilot-B_Mask.gbs",
+      "sha256": "d0a5c653ca3cfd1ca479f2e3b9a61279f13d45da13bd596fc3cadfb3e687260a",
+      "bytes": 37068
+    },
+    {
+      "path": "gerber/Virgo-Pilot-B_Paste.gbp",
+      "sha256": "1058ac51fbc3213df7002c7ea604750e18517a3c7fbf11a322ac1d20bd743692",
+      "bytes": 504
+    },
+    {
+      "path": "gerber/Virgo-Pilot-B_Silkscreen.gbo",
+      "sha256": "af0e2140d2812d63f5776d4079b8c76e9bd23aa55d5b73c6d257a6b98c18c5cd",
+      "bytes": 82519
+    },
+    {
+      "path": "gerber/Virgo-Pilot-Edge_Cuts.gm1",
+      "sha256": "4d4c792e3fe0e8ccc466a3f54f590f5d5140f5bc46a29b507280deb810541b1a",
+      "bytes": 991
+    },
+    {
+      "path": "gerber/Virgo-Pilot-F_Cu.gtl",
+      "sha256": "bf00fa966a29410d50b63cfe6b9834d5736ff18e6e3b32896248bcb70def49a6",
+      "bytes": 538610
+    },
+    {
+      "path": "gerber/Virgo-Pilot-F_Mask.gts",
+      "sha256": "f78e6c5fe2e6d3a67abb2e0bf1612c124bc746c47f787d403fae07153c74a48e",
+      "bytes": 571224
+    },
+    {
+      "path": "gerber/Virgo-Pilot-F_Paste.gtp",
+      "sha256": "1872ff555c1aa5db288037c71907746bec62f8338cf5d73682a56822a57eff68",
+      "bytes": 35715
+    },
+    {
+      "path": "gerber/Virgo-Pilot-F_Silkscreen.gto",
+      "sha256": "eeec70e65440cd835a274043d1ddd751e6c46830264ec23cec3c413e809ff505",
+      "bytes": 1070137
+    },
+    {
+      "path": "gerber/Virgo-Pilot-GND_BOTTOM.g4",
+      "sha256": "60009f8b5d35425fef5550b6f732f3d6a2c9bb8b7aa6538d60691fb0bd854152",
+      "bytes": 547432
+    },
+    {
+      "path": "gerber/Virgo-Pilot-GND_TOP.g1",
+      "sha256": "fd4614d43d6d5a6e31dddfe588436516dd3a46f91c6d717545a87e0eafb2d097",
+      "bytes": 547432
+    },
+    {
+      "path": "gerber/Virgo-Pilot-In2_Cu.g2",
+      "sha256": "578ee56908c462df32a3bfc95037b7a9b60b6cd648b199db753c1c7b1ec6563d",
+      "bytes": 55288
+    },
+    {
+      "path": "gerber/Virgo-Pilot-In3_Cu.g3",
+      "sha256": "5a726913200155fe4ff171695e883c812ba9410febc0404dc21f973bb026aee8",
+      "bytes": 47431
+    },
+    {
+      "path": "gerber/Virgo-Pilot-job.gbrjob",
+      "sha256": "dafb4b1db22bac852d2bfd63553090a60046350f06a6f44b5a421c4cf5300e5c",
+      "bytes": 4871
+    },
+    {
+      "path": "README.md",
+      "sha256": "2e6a5221a3ffe3403b98cbe5fabfefe6461bbe6eac6dbc2765bef7799c4fde9c",
+      "bytes": 2310
+    }
+  ],
+  "excludes": "self, _submit ZIP containers and user-made .rar/.7z archives of earlier releases"
+}

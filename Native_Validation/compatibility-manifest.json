@@ -1,0 +1,9 @@
+{
+  "release": "Finish_08",
+  "board_sha256": "549b70c0f5eaec2139193ee1d3253e6d480027b11ad795ae58b79d1fb6323889",
+  "syntax": "KiCad 10.99 native transform syntax",
+  "parser_policy": "Old KRT must not load native transforms. Historical 256-part parser fixture is not current release validation.",
+  "validation": "../Finish_08/reports/package-verification.json",
+  "footprints": 260,
+  "pads": 998
+}
